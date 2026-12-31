@@ -1,0 +1,10 @@
+I-code : installation
+
+1. Décompressez le zip.
+2. Envoyez TOUS les fichiers (sans sous-dossier), à côté de index.html, sur un hébergeur HTTPS
+3. Android (Chrome) : ouvrez l’adresse, puis Paramètres > Installer I-code.
+   iPhone (Safari) : bouton Partager > Sur l’écran d’accueil.
+4. Ouvrez l’application une fois avec Internet ; elle fonctionne ensuite hors connexion
+   (sauf la dictée vocale et les envois).
+
+Ouvrir index.html directement permet d’essayer l’application, mais pas de l’installer.

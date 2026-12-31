@@ -1,0 +1,53 @@
+{
+ "name": "I-code",
+ "short_name": "I-code",
+ "description": "Cryptage en nombres et morse",
+ "lang": "fr",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0c0d11",
+ "theme_color": "#0c0d11",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "./index.html",
+ "share_target": {
+  "action": "./share",
+  "method": "POST",
+  "enctype": "multipart/form-data",
+  "params": {
+   "files": [
+    {
+     "name": "audio",
+     "accept": [
+      "audio/*",
+      "application/ogg",
+      ".mp3",
+      ".aac",
+      ".m4a",
+      ".opus",
+      ".ogg",
+      ".wav",
+      ".amr"
+     ]
+    }
+   ]
+  }
+ }
+}
